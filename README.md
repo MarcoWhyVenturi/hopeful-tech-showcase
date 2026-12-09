@@ -8,7 +8,8 @@ A winter mystery inside a phone. This is the opening of the original playable pr
 
 - `index.html`: the browser build for the opening scene. It runs without a server or an account. It also opens locally.
 - [The order-layout regression](docs/layout-regression.md): how an eight-pixel jump was isolated, fixed and checked in the actual game.
-- No complete project, future chapter story data, project saves, development files or background soundtrack.
+- No complete project, future chapter story data, project saves or development files.
+- Background music in the demo: **Blue Snow Window**, created with ElevenLabs Music and embedded for in-game playback. The audio is not provided as a standalone download or licensed for reuse by this repository.
 
 The demo uses separate local-save keys and supports English, Ukrainian and Russian. The actual implementation uses one inventory state for merge validity and order readiness, ties visible clues to the chat state and keeps the evidence archive available without charging the same clue twice. AI assistance was used in art iteration, implementation and QA.
 
