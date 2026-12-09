@@ -1,0 +1,128 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hopeful · Case file 01</title><meta name="description" content="A playable technical slice of Marco Venturi’s winter mystery."><style>:root{color-scheme:dark;--ink:#f6f1e6;--faint:#bdc7d5;--gold:#ffcf8e;--stroke:#ffffff25;--mid:#273946;--deep:#0a141c;--paper:#f0e3c8;--accent:#88e4cb;font-family:system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;color:var(--ink);min-height:100vh;background:radial-gradient(ellipse at 65% 27%,#354e57 0%,transparent 52%),radial-gradient(ellipse at 88% 100%,#495864 0%,transparent 48%),#101d2a}body:before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(circle,#d5e6ef 1px,transparent 1.7px),radial-gradient(circle,#d5e6ef 1px,transparent 1.7px);background-size:61px 83px,103px 129px;background-position:6px 0,26px 20px;mask-image:linear-gradient(black,transparent 76%)}button{font:inherit;cursor:pointer;min-height:44px;color:inherit}button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}button:disabled{cursor:default}.layout{width:min(1080px,100% - 48px);margin:auto;position:relative;padding:22px 0 28px}.mast{display:flex;gap:12px;justify-content:space-between;align-items:center;min-height:55px;border-bottom:1px solid var(--stroke)}.mark,.kicker,.signal,.eyebrow,.phonefoot{font-size:11px;letter-spacing:.13em;font-weight:760}.mark{display:flex;gap:9px;align-items:center;color:var(--faint)}.mark>span,.kicker{color:var(--gold)}.mark>i{height:12px;border-left:1px solid #afb8be}.mast nav{display:flex;gap:5px}.mast button,.phonefoot button{background:transparent;border:1px solid var(--stroke);border-radius:8px;min-width:44px}.mast button[aria-pressed=true]{background:#ffcf8e;color:#28231c;border-color:transparent}.columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(325px,430px);gap:clamp(28px,8vw,102px);align-items:center;padding-top:clamp(24px,6vh,68px)}.intro h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(64px,11vw,152px);letter-spacing:-.07em;line-height:.9;margin:10px 0 20px}.intro h1 span{color:var(--gold)}.hero-lede{font-family:Georgia,serif;font-size:clamp(23px,3vw,35px);margin:0 0 15px}.deck{max-width:390px;color:var(--faint);line-height:1.55}.steps{margin:30px 0 20px;max-width:390px}.steps div{display:flex;gap:16px;padding:10px 0;border-top:1px solid var(--stroke);align-items:center}.steps b{color:var(--gold);font:13px ui-monospace,monospace}.design{color:var(--faint);line-height:1.55;max-width:430px}.design summary{display:flex;align-items:center;gap:9px;min-height:44px;cursor:pointer}.design summary:before{content:'+';color:var(--gold);font-size:20px}.design[open] summary:before{content:'−'}.phone{background:linear-gradient(170deg,#24394a,#142735 75%);border:1px solid #a7c0d064;border-radius:27px;box-shadow:0 28px 80px #03090ce0,inset 0 0 0 4px #101c24;padding:9px;overflow:hidden}.phonebar,.phonefoot{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:3px 12px}.lockup{font-family:Georgia,serif;font-size:21px;color:var(--gold)}.signal{color:var(--accent);text-align:right}.phonefoot{border-top:1px solid var(--stroke);color:var(--faint);min-height:58px}.phonefoot button{padding:0 12px;letter-spacing:.02em}.feedback{min-height:46px;margin:0;padding:8px 13px;color:#cddde5;font-size:13px;line-height:1.35}.pane{background:#0b1924;border:1px solid var(--stroke);border-radius:16px;padding:13px;min-height:390px}.eyebrow{color:var(--gold);margin:1px 0 10px}.chat{display:grid;gap:8px}.msg{border-radius:12px 12px 12px 4px;padding:10px 11px;color:#182b38;background:var(--paper);max-width:90%;font-size:14px;line-height:1.4}.msg span{display:block;font-size:11px;font-weight:750;color:#5c4935}.msg.me{justify-self:end;border-radius:12px 12px 4px 12px;background:#355766;color:#fff}.msg.me span{color:#aeefdf}.msg.dark{background:#263d4b;color:#edf5ff;border:1px solid #687b89}.msg.dark span{color:#bcd5da}.primary,.choice{display:block;width:100%;background:linear-gradient(#ffda9d,#edb96e);color:#251b15;border:none;border-radius:9px;padding:7px 10px;font-weight:760;margin-top:12px}.choice{background:#2b4655;color:var(--ink);border:1px solid #6b8796;text-align:left}.order{min-height:62px;display:grid;grid-template-columns:40px 1fr auto;align-items:center;gap:7px;padding:5px 7px;border-radius:11px;border:1px solid #796646;background:#362e27;margin-bottom:9px}.order b{font-size:12px}.order .state{border:1px solid #b39870;color:#ffe0ad;border-radius:8px;padding:4px 6px;font-size:11px;font-weight:780;white-space:nowrap}.order[data-ready=true]{border-color:#91e1c8;background:#153c38}.order[data-ready=true] .state{background:#9ef2d8;color:#173732;border-color:#9ef2d8}.order button{border:0;background:transparent;min-width:44px;white-space:nowrap;padding:0}.order .art{width:38px;height:38px}.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.cell{width:100%;aspect-ratio:1/1;border-radius:9px;min-height:44px;display:grid;place-items:center;position:relative;border:1px solid #7691a771;background:linear-gradient(155deg,#2b4658,#172a3d);padding:2px;touch-action:manipulation}.cell svg{pointer-events:none;width:80%;height:80%}.cell[data-kind=snow]{background:#273748}.cell[aria-pressed=true]{border:2px solid #ffd698;background:#4c4451}.cell[data-match=true]{border-color:#80dfc0}.cell small{position:absolute;right:3px;bottom:2px;font-size:9px;color:#daefff;padding:1px 3px;background:#102536;border-radius:4px}.archive{display:grid;gap:10px}.artifact{background:#142a38;border:1px solid #52778b;padding:13px;border-radius:13px}.artifact .chat{gap:9px}.artifact .msg{font-size:13px}.result{border:1px solid #91e1c8;border-radius:10px;padding:10px 12px;background:#123834;font-size:13px;line-height:1.4}.hero-line{display:block;width:100%;height:66px;margin:1px auto 10px;border-bottom:1px solid var(--stroke)}@media(max-width:755px){.columns{grid-template-columns:1fr;gap:15px;padding-top:21px}.layout{width:min(490px,100% - 22px);padding-top:4px}.intro h1{font-size:64px;margin:0 0 8px}.hero-lede{font-size:22px;margin-bottom:6px}.kicker{margin:0 0 9px}.deck{margin:6px 0}.steps{display:none}.design{display:none}.pane{min-height:unset}.pane .grid{margin-bottom:2px}.intro{padding:0 4px}}@media(max-width:350px){.pane{padding:8px}.grid{gap:4px}.order{gap:4px;grid-template-columns:26px 1fr auto}.order .art{width:26px;height:28px}.mark{font-size:9px}.lockup{font-size:18px}.phonebar,.phonefoot{padding-left:6px;padding-right:6px}}
+.order{grid-template-columns:40px minmax(0,1fr) 99px}.order button{justify-self:end}.order b{overflow-wrap:anywhere}@media(max-width:350px){.order{grid-template-columns:26px minmax(0,1fr) 99px}}</style></head><body>
+<main class="layout"><header class="mast"><p class="mark"><span aria-hidden="true">⟡</span> MARCO VENTURI <i></i> GAME DESIGN PORTFOLIO</p><nav aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="uk" aria-pressed="false">UA</button></nav></header>
+<div class="columns"><section class="intro" aria-labelledby="title"><p class="kicker" id="kicker"></p><h1 id="title">Hopeful<span>.</span></h1><p class="hero-lede" id="lede"></p><p class="deck" id="deck"></p>
+<div class="steps"><div><b>01</b><span id="step1"></span></div><div><b>02</b><span id="step2"></span></div><div><b>03</b><span id="step3"></span></div></div>
+<details class="design"><summary id="design"></summary><p id="designBody"></p></details></section>
+<section class="phone" id="play" aria-label="Playable demo"><header class="phonebar"><span class="lockup">⟡ <b>Hopeful</b></span><span class="signal" id="signal"></span></header>
+<div id="stage"></div><p class="feedback" id="status" role="status" aria-live="polite"></p><footer class="phonefoot"><span id="footer"></span><button id="reset" type="button"></button></footer></section></div></main>
+<script type="module">const columns = 5;
+const labels = {map:'Trail map', compass:'Compass', lens:'Field binoculars', snow:'Snowbank'};
+const initial = () => ({
+  cells: [null,'snow',null,null,null,null,'map','map',null,'snow',null,'snow','compass','snow',null,null,null,null,'snow',null,'snow',null,null,null,null],
+  selected: null, recovered: false, open: false, answer: null
+});
+const upgrade = {map:'compass', compass:'lens'};
+const goodIndex = (s,i) => Number.isInteger(i) && i >= 0 && i < s.cells.length;
+function select(s,i) {
+  if (!goodIndex(s,i) || s.recovered) return [s,'idle'];
+  const current = s.cells[i];
+  if (s.selected === i) return [{...s, selected:null},'idle'];
+  if (s.selected !== null && current && current !== 'snow') {
+    const from = s.selected, kind=s.cells[from];
+    if (kind === current && upgrade[kind]) {
+      const cells = [...s.cells];
+      cells[from] = null; cells[i] = upgrade[kind];
+      return [{...s,cells,selected:null},cells[i] === 'lens' ? 'ready' : 'merge'];
+    }
+  }
+  if (current === 'snow') return [s,'blocked'];
+  if (!current) {
+    if (s.selected === null) return [s,'idle'];
+    const cells = [...s.cells];
+    cells[i] = cells[s.selected]; cells[s.selected] = null;
+    return [{...s,cells,selected:null},'move'];
+  }
+  return [{...s,selected:i},'pick'];
+}
+const ready = s => !s.recovered && s.cells.includes('lens');
+function handIn(s) {
+  if (!ready(s)) return s;
+  const i = s.cells.indexOf('lens');
+  return {...s,cells:s.cells.map((k,j)=>i===j?null:k),selected:null,recovered:true};
+}
+const openClue = s => s.recovered ? {...s,open:true} : s;
+const answer = (s,value) => s.open && !s.answer && ['time','sender'].includes(value) ? {...s,answer:value} : s;
+
+const en = {
+ kicker:'CASE FILE 01 / PLAYABLE EXCERPT',lede:'A winter mystery inside a phone.',
+ deck:'A midnight message leads back to a snowbound hotel. Try a short route from the chat, through a merge order, to your first piece of evidence.',
+ step1:'Read the message',step2:'Complete the field order',step3:'Make the first deduction',
+ design:'Why does the story pause for a merge?',designBody:'Completing an order earns access to a specific clue. The player knows what they are working toward, then gets to make sense of the evidence themselves.',
+ signal:'● FIELD MODE',footer:'PORTFOLIO EXCERPT · NO SPOILERS',reset:'Restart',
+ chat:'HOPEFUL / GROUP CHAT',stella:'Stella',you:'You',unknown:'Unknown',line1:'If the signal drops, meet me at the lodge. Bring something to see across the slope.',line2:'On my way.',line3:'You might want to check when you sent that.',
+ begin:'Check the field bag',bag:'FIELD BAG / ONE ORDER',order:'Field binoculars',pending:'Not ready',give:'Hand in',
+ recover:'Open the recovered clue',evidence:'EVIDENCE 01 / MESSAGE LOG',context:'What do you check first?',time:'Compare the timestamps',sender:'Check the sender',
+ tip:'Tap two matching pieces. Start with the two maps.',pick:'Now select a matching piece or an empty tile.',blocked:'Snowbank. That tile is still closed.',merge:'Maps became a compass. Combine the two compasses.',
+ moved:'Piece moved.',ready:'Binoculars ready. Hand them in to get the clue.',recovered:'Evidence recovered. The message log is ready.',
+ start:'Read the exchange, then check your field bag.',before:'Open the message log to compare the two entries.',
+ c1:'Where are you? I’m waiting by the slope.',c2:'I’m awake. On my way.',
+ tResult:'The reply was sent three minutes later. The player was awake; the chat’s version of events now needs a second look.',
+ sResult:'The sender alone proves little. The two timestamps tell you what changed: someone replied while the group thought the player was asleep.',
+ names:labels
+};
+const uk = {
+ kicker:'СПРАВА 01 / ІГРОВИЙ УРИВОК',lede:'Зимовий детектив усередині телефона.',
+ deck:'Нічне повідомлення веде до засніженого готелю. Пройди короткий шлях від чату через замовлення до першої зачіпки.',
+ step1:'Прочитай повідомлення',step2:'Виконай замовлення',step3:'Зроби перший висновок',
+ design:'Навіщо тут об’єднувати предмети?',designBody:'За виконане замовлення гравець отримує доступ до конкретної зачіпки. Він бачить, заради чого грає, а потім сам тлумачить доказ.',
+ signal:'● РЕЖИМ ПОШУКУ',footer:'ДЕМО ДЛЯ ПОРТФОЛІО · БЕЗ СПОЙЛЕРІВ',reset:'Спочатку',
+ chat:'HOPEFUL / ГРУПОВИЙ ЧАТ',stella:'Стелла',you:'Ти',unknown:'Невідомий',line1:'Якщо зникне зв’язок, зустрінемося біля готелю. Візьми щось, щоб роздивитися схил.',line2:'Уже йду.',line3:'Може, перевіриш, коли ти це написав?',
+ begin:'Відкрити польову сумку',bag:'ПОЛЬОВА СУМКА / ЗАМОВЛЕННЯ',order:'Бінокль',pending:'Ще не готово',give:'Здати',
+ recover:'Відкрити знайдену зачіпку',evidence:'ДОКАЗ 01 / ЖУРНАЛ ПОВІДОМЛЕНЬ',context:'Що перевірити спочатку?',time:'Зіставити час',sender:'Перевірити відправника',
+ tip:'Торкнися двох однакових предметів. Почни з двох мап.',pick:'Обери такий самий предмет або порожню клітинку.',blocked:'Замет. Ця клітинка ще закрита.',merge:'З мап вийшов компас. Тепер об’єднай два компаси.',
+ moved:'Предмет переміщено.',ready:'Бінокль готовий. Здай його, щоб отримати зачіпку.',recovered:'Зачіпку знайдено. Відкрий журнал повідомлень.',
+ start:'Прочитай переписку, тоді відкрий сумку.',before:'Відкрий журнал і зістав два записи.',
+ c1:'Ти де? Я чекаю біля схилу.',c2:'Я не сплю. Уже йду.',
+ tResult:'Відповідь надійшла за три хвилини. Гравець не спав, тож версію подій із чату варто перевірити.',
+ sResult:'Сам відправник мало що доводить. Вирішальним є час: відповідь надійшла, коли друзі вважали, що гравець спить.',
+ names:{map:'Мапа',compass:'Компас',lens:'Бінокль',snow:'Замет'}
+};
+const artwork = {
+ map:'<path d="m8 14 12-5 10 4 10-5 1 23-11 5-10-4-12 5z" fill="#f3ce91" stroke="#1b2836" stroke-width="2"/><path d="m20 9 0 23m10-19 0 23" stroke="#987554" stroke-width="1.4"/><path d="m12 28 5-10 6 6 8-7 6 4" fill="none" stroke="#467e68" stroke-width="2.5" stroke-linecap="round"/><circle cx="35" cy="15" r="4" fill="#cf6b56"/>',
+ compass:'<circle cx="24" cy="24" r="17" fill="#d7a460" stroke="#202a36" stroke-width="2.5"/><circle cx="24" cy="24" r="13" fill="#214556" stroke="#ffe2a8" stroke-width="1.5"/><path d="m16 32 5-12 11-4-4 11z" fill="#ffe4ac"/><path d="m21 20 11-4-4 11z" fill="#f48368"/><circle cx="24" cy="24" r="2" fill="#b97355"/>',
+ lens:'<path d="m7 32 5-17h8l4 8 4-8h8l5 17-8 6-9-6-9 6z" fill="#d6a35f" stroke="#111f2e" stroke-width="2"/><circle cx="14" cy="32" r="8" fill="#19384c" stroke="#f4c77b" stroke-width="2"/><circle cx="34" cy="32" r="8" fill="#19384c" stroke="#f4c77b" stroke-width="2"/><path d="M11 32a3 3 0 0 1 3-3m17 3a3 3 0 0 1 3-3" fill="none" stroke="#b9f1e6" stroke-width="1.8" stroke-linecap="round"/>',
+ snow:'<path d="M4 36c2-8 8-7 11-13 4-7 11-13 16-7 5 5 3 8 9 10 3 2 4 5 4 10z" fill="#a3bed0"/><path d="M9 29c4-2 8-9 12-11 6-4 9-4 13 2-5-2-7 1-11 4-7 4-10 3-14 5z" fill="#ebf7ff"/><path d="M4 37h39c0-3-2-5-5-6l-11 1-12 3z" fill="#627f9b"/>'
+};
+const mountains = '<svg class="hero-line" viewBox="0 0 350 66" preserveAspectRatio="none" aria-hidden="true"><path d="M0 64 60 42 96 10 128 36 153 18 197 44 224 22 276 45 350 20V66H0Z" fill="#28495c"/><path d="M0 63 72 47 94 16 117 40 125 40 153 25 190 45 210 32 226 27 259 48 296 44 350 33" fill="none" stroke="#a8d0db" stroke-width="2"/><path d="M276 56h35v10h-35z" fill="#613f37"/><path d="m272 57 21-11 21 11z" fill="#e0d3b4"/><path d="M282 59h5v4h-5zm10 0h5v4h-5zm9 0h5v4h-5z" fill="#ffd388"/></svg>';
+const art = kind => kind ? '<svg class="art" viewBox="0 0 48 48" aria-hidden="true">'+artwork[kind]+'</svg>' : '';
+const $=id=>document.getElementById(id);
+const action=(name,label,cls='primary')=>'<button class="'+cls+'" type="button" data-action="'+name+'">'+label+'</button>';
+let state=initial(), stage='chat', status='start', lang='en';
+try{lang=localStorage.getItem('hopeful-showcase-lang')==='uk'?'uk':'en';}catch{}
+const message=(name,body,kind='')=>'<div class="msg '+kind+'"><span>'+name+'</span>'+body+'</div>';
+function render(focus){
+  const d=lang==='uk'?uk:en;
+  document.documentElement.lang=lang;
+  for(const k of ['kicker','lede','deck','step1','step2','step3','design','designBody','signal','footer','reset'])$(k).textContent=d[k];
+  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
+  $('status').textContent=d[status]||'';
+  let h='';
+  if(stage==='chat')h='<section class="pane"><p class="eyebrow">'+d.chat+'</p>'+mountains+'<div class="chat">'+message(d.stella,d.line1)+message(d.you,d.line2,'me')+message(d.unknown,d.line3,'dark')+'</div>'+action('begin',d.begin)+'</section>';
+  if(stage==='board'){
+    const k=ready(state);
+    h='<section class="pane"><p class="eyebrow">'+d.bag+'</p><div class="order" data-ready="'+k+'">'+art('lens')+'<b>'+d.order+'</b><button type="button" data-action="give" '+(k?'':'disabled')+'><span class="state">'+(k?d.give:d.pending)+'</span></button></div><div class="grid">'+state.cells.map((v,i)=>{
+      const cell=(i+1)+' · '+(d.names[v]||(lang==='uk'?'Порожня клітинка':'Empty tile'));
+      const match=state.selected!==null&&state.selected!==i&&state.cells[state.selected]===v&&v!=='lens';
+      return '<button type="button" class="cell" data-cell="'+i+'" data-kind="'+(v||'')+'" data-match="'+match+'" aria-pressed="'+(state.selected===i)+'" aria-label="'+cell+'">'+art(v)+(v==='snow'?'<small aria-hidden="true">⌑</small>':'')+'</button>';
+    }).join('')+'</div></section>';
+  }
+  if(stage==='archive')h='<section class="pane archive"><p class="eyebrow">'+d.evidence+'</p>'+
+    (state.open?'<div class="artifact"><div class="chat">'+message(d.stella+' · 00:04',d.c1)+message(d.you+' · 00:07',d.c2,'me')+'</div></div>':'<div class="artifact">'+d.before+'</div>'+action('open',d.recover))+
+    (state.open?(state.answer?'<p class="result" tabindex="-1" id="result">'+d[state.answer==='time'?'tResult':'sResult']+'</p>':'<div><b>'+d.context+'</b>'+action('time',d.time,'choice')+action('sender',d.sender,'choice')+'</div>'):'')+'</section>';
+  $('stage').innerHTML=h;
+  if(focus)document.querySelector(focus)?.focus({preventScroll:true});
+}
+document.addEventListener('click',e=>{
+ const button=e.target.closest('button');if(!button||button.disabled)return;
+ if(button.dataset.lang){lang=button.dataset.lang;try{localStorage.setItem('hopeful-showcase-lang',lang)}catch{};render();return;}
+ if(button.id==='reset'){state=initial();stage='chat';status='start';render('[data-action=begin]');return;}
+ if(button.dataset.cell!==undefined){const i=Number(button.dataset.cell);let event;[state,event]=select(state,i);status=({pick:'pick',ready:'ready',merge:'merge',move:'moved',blocked:'blocked'})[event]||'tip';render(event==='ready'?'[data-action=give]':'[data-cell="'+i+'"]');return;}
+ const a=button.dataset.action;
+ if(a==='begin'){stage='board';status='tip';render('[data-cell="6"]');}
+ else if(a==='give'&&ready(state)){state=handIn(state);stage='archive';status='recovered';render('[data-action=open]');}
+ else if(a==='open'){state=openClue(state);status='';render('[data-action=time]');}
+ else if(a==='sender'||a==='time'){state=answer(state,a);render('#result');}
+});
+render();
+</script></body></html>
